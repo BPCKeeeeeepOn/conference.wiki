@@ -4,4 +4,5 @@
 
 | 序号 | 环境 | 地址 |
 | --- | --- | --- |
-| 1 | prod | http://121.4.158.7:8085 |
+| 1 | dev | http://47.105.221.99:8085 |
+| 2 | prod | http://api.tyson.madeinidea-china.com |
