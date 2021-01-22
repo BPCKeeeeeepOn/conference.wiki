@@ -2,7 +2,9 @@
 <project version="4">
   <component name="ChangeListManager">
     <list default="true" id="2772636d-2026-4354-bc48-8a865ebfef83" name="Default" comment="">
-      <change beforePath="$PROJECT_DIR$/api/接口说明.md" beforeDir="false" afterPath="$PROJECT_DIR$/api/接口说明.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api/后端接口说明.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/api/接口说明.md" beforeDir="false" afterPath="$PROJECT_DIR$/api/前端接口说明.md" afterDir="false" />
     </list>
     <option name="EXCLUDED_CONVERTED_TO_IGNORED" value="true" />
     <option name="TRACKING_ENABLED" value="true" />
@@ -37,12 +39,24 @@
           </provider>
         </entry>
       </file>
-      <file leaf-file-name="接口说明.md" pinned="false" current-in-tab="true">
-        <entry file="file://$PROJECT_DIR$/api/接口说明.md">
+      <file leaf-file-name="前端接口说明.md" pinned="false" current-in-tab="false">
+        <entry file="file://$PROJECT_DIR$/api/前端接口说明.md">
           <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
             <state split_layout="SPLIT">
-              <first_editor relative-caret-position="275">
-                <caret line="464" column="17" lean-forward="true" selection-start-line="464" selection-start-column="17" selection-end-line="464" selection-end-column="17" />
+              <first_editor relative-caret-position="242">
+                <caret line="664" column="32" lean-forward="true" selection-start-line="664" selection-start-column="32" selection-end-line="664" selection-end-column="32" />
+              </first_editor>
+              <second_editor />
+            </state>
+          </provider>
+        </entry>
+      </file>
+      <file leaf-file-name="后端接口说明.md" pinned="false" current-in-tab="true">
+        <entry file="file://$PROJECT_DIR$/api/后端接口说明.md">
+          <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
+            <state split_layout="SPLIT">
+              <first_editor relative-caret-position="207">
+                <caret line="324" column="25" lean-forward="true" selection-start-line="324" selection-start-column="25" selection-end-line="324" selection-end-column="25" />
               </first_editor>
               <second_editor />
             </state>
@@ -67,6 +81,8 @@
         <option value="$PROJECT_DIR$/api/公共说明.md" />
         <option value="$PROJECT_DIR$/Home.md" />
         <option value="$PROJECT_DIR$/api/接口说明.md" />
+        <option value="$PROJECT_DIR$/api/后端接口说明.md" />
+        <option value="$PROJECT_DIR$/api/前端接口说明.md" />
       </list>
     </option>
   </component>
@@ -82,10 +98,10 @@
   <component name="NodePackageJsonFileManager">
     <packageJsonPaths />
   </component>
-  <component name="ProjectFrameBounds" extendedState="6" fullScreen="true">
-    <option name="y" value="23" />
+  <component name="ProjectFrameBounds" fullScreen="true">
+    <option name="y" value="25" />
     <option name="width" value="1440" />
-    <option name="height" value="823" />
+    <option name="height" value="813" />
   </component>
   <component name="ProjectView">
     <navigator proportions="" version="1">
@@ -191,15 +207,15 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1611156411195</updated>
-      <workItem from="1611156412885" duration="6554000" />
+      <workItem from="1611156412885" duration="10426000" />
     </task>
     <servers />
   </component>
   <component name="TimeTrackingManager">
-    <option name="totallyTimeSpent" value="6554000" />
+    <option name="totallyTimeSpent" value="10426000" />
   </component>
   <component name="ToolWindowManager">
-    <frame x="0" y="0" width="1440" height="900" extended-state="6" />
+    <frame x="0" y="0" width="1440" height="900" extended-state="0" />
     <editor active="true" />
     <layout>
       <window_info anchor="right" id="Palette" />
@@ -263,11 +279,21 @@
         </state>
       </provider>
     </entry>
-    <entry file="file://$PROJECT_DIR$/api/接口说明.md">
+    <entry file="file://$PROJECT_DIR$/api/前端接口说明.md">
       <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
         <state split_layout="SPLIT">
-          <first_editor relative-caret-position="275">
-            <caret line="464" column="17" lean-forward="true" selection-start-line="464" selection-start-column="17" selection-end-line="464" selection-end-column="17" />
+          <first_editor relative-caret-position="242">
+            <caret line="664" column="32" lean-forward="true" selection-start-line="664" selection-start-column="32" selection-end-line="664" selection-end-column="32" />
+          </first_editor>
+          <second_editor />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/api/后端接口说明.md">
+      <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
+        <state split_layout="SPLIT">
+          <first_editor relative-caret-position="207">
+            <caret line="324" column="25" lean-forward="true" selection-start-line="324" selection-start-column="25" selection-end-line="324" selection-end-column="25" />
           </first_editor>
           <second_editor />
         </state>
