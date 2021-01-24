@@ -2,8 +2,6 @@
 <project version="4">
   <component name="ChangeListManager">
     <list default="true" id="2772636d-2026-4354-bc48-8a865ebfef83" name="Default" comment="">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/api/前端接口说明.md" beforeDir="false" afterPath="$PROJECT_DIR$/api/前端接口说明.md" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/api/后端接口说明.md" beforeDir="false" afterPath="$PROJECT_DIR$/api/后端接口说明.md" afterDir="false" />
     </list>
     <option name="EXCLUDED_CONVERTED_TO_IGNORED" value="true" />
@@ -55,8 +53,8 @@
         <entry file="file://$PROJECT_DIR$/api/后端接口说明.md">
           <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
             <state split_layout="SPLIT">
-              <first_editor relative-caret-position="332">
-                <caret line="663" column="32" lean-forward="true" selection-start-line="663" selection-start-column="32" selection-end-line="663" selection-end-column="32" />
+              <first_editor relative-caret-position="143">
+                <caret line="607" lean-forward="true" selection-start-line="607" selection-end-line="607" />
               </first_editor>
               <second_editor />
             </state>
@@ -214,12 +212,12 @@
       <option name="presentableId" value="Default" />
       <updated>1611156411195</updated>
       <workItem from="1611156412885" duration="12284000" />
-      <workItem from="1611471988925" duration="563000" />
+      <workItem from="1611471988925" duration="1663000" />
     </task>
     <servers />
   </component>
   <component name="TimeTrackingManager">
-    <option name="totallyTimeSpent" value="12847000" />
+    <option name="totallyTimeSpent" value="13947000" />
   </component>
   <component name="ToolWindowManager">
     <frame x="0" y="0" width="1440" height="900" extended-state="0" />
@@ -246,8 +244,8 @@
       <window_info anchor="right" id="Capture Analysis" order="3" />
       <window_info anchor="bottom" id="Run" order="2" />
       <window_info anchor="bottom" id="Version Control" order="7" />
-      <window_info anchor="bottom" id="Terminal" order="7" visible="true" weight="0.27811366" />
-      <window_info active="true" content_ui="combo" id="Project" order="0" visible="true" weight="0.1788269" />
+      <window_info active="true" anchor="bottom" id="Terminal" order="7" visible="true" weight="0.4183797" />
+      <window_info content_ui="combo" id="Project" order="0" visible="true" weight="0.1788269" />
       <window_info id="JRebel" order="2" side_tool="true" />
       <window_info anchor="right" id="Theme Preview" order="3" />
       <window_info id="Favorites" order="2" side_tool="true" />
@@ -339,8 +337,8 @@
     <entry file="file://$PROJECT_DIR$/api/后端接口说明.md">
       <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
         <state split_layout="SPLIT">
-          <first_editor relative-caret-position="332">
-            <caret line="663" column="32" lean-forward="true" selection-start-line="663" selection-start-column="32" selection-end-line="663" selection-end-column="32" />
+          <first_editor relative-caret-position="143">
+            <caret line="607" lean-forward="true" selection-start-line="607" selection-end-line="607" />
           </first_editor>
           <second_editor />
         </state>
